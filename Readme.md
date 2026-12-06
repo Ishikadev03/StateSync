@@ -2,9 +2,9 @@
 
 Hackathon problem statement **SNH-WD-01**. A web app that reconstructs a user's exact *working state* (not just saved data) across devices, connectivity loss, crashes and long gaps.
 
-**Live demo:** `<your Vercel URL>`  
-**API:** `<your Render URL>/api/health`  
-**Demo video:** `<your video link>`
+**Live demo:** `https://state-sync-seven.vercel.app`  
+**API:** `https://statesync-zrym.onrender.com/api/health`
+**Demo video:** `https://www.loom.com/share/1cf8e86df46e41a69a80c97daf383ea6`
 
 ## The problem
 
