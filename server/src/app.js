@@ -6,7 +6,13 @@ import stateRoutes from './routes/state.js';
 
 export function createApp() {
   const app = express();
-  const CLIENT_URL = process.env.CLIENT_URL || 'http://localhost:5173';
+  const CLIENT_URL = (process.env.CLIENT_URL || 'http://localhost:5173').replace(/\/+$/, '');
+
+  // Collapse accidental leading double slashes (//api/... -> /api/...)
+  app.use((req, _res, next) => {
+    req.url = req.url.replace(/^\/{2,}/, '/');
+    next();
+  });
 
   app.use(
     cors({
